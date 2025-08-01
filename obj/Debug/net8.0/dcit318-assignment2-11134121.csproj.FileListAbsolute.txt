@@ -1,0 +1,14 @@
+C:\Users\willi\dcit318-assignment2-11134121\bin\Debug\net8.0\dcit318-assignment2-11134121.exe
+C:\Users\willi\dcit318-assignment2-11134121\bin\Debug\net8.0\dcit318-assignment2-11134121.deps.json
+C:\Users\willi\dcit318-assignment2-11134121\bin\Debug\net8.0\dcit318-assignment2-11134121.runtimeconfig.json
+C:\Users\willi\dcit318-assignment2-11134121\bin\Debug\net8.0\dcit318-assignment2-11134121.dll
+C:\Users\willi\dcit318-assignment2-11134121\bin\Debug\net8.0\dcit318-assignment2-11134121.pdb
+C:\Users\willi\dcit318-assignment2-11134121\obj\Debug\net8.0\dcit318-assignment2-11134121.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\willi\dcit318-assignment2-11134121\obj\Debug\net8.0\dcit318-assignment2-11134121.AssemblyInfoInputs.cache
+C:\Users\willi\dcit318-assignment2-11134121\obj\Debug\net8.0\dcit318-assignment2-11134121.AssemblyInfo.cs
+C:\Users\willi\dcit318-assignment2-11134121\obj\Debug\net8.0\dcit318-assignment2-11134121.csproj.CoreCompileInputs.cache
+C:\Users\willi\dcit318-assignment2-11134121\obj\Debug\net8.0\dcit318-assignment2-11134121.dll
+C:\Users\willi\dcit318-assignment2-11134121\obj\Debug\net8.0\refint\dcit318-assignment2-11134121.dll
+C:\Users\willi\dcit318-assignment2-11134121\obj\Debug\net8.0\dcit318-assignment2-11134121.pdb
+C:\Users\willi\dcit318-assignment2-11134121\obj\Debug\net8.0\dcit318-assignment2-11134121.genruntimeconfig.cache
+C:\Users\willi\dcit318-assignment2-11134121\obj\Debug\net8.0\ref\dcit318-assignment2-11134121.dll
